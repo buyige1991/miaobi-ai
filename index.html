@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MiaoBi AI (妙笔生花) — AI Story Bible & Long-Form Fiction Studio</title>
+  <meta name="description" content="MiaoBi AI is an AI-native creative studio for serialized web fiction authors. Maintain 500,000+ word continuity with structured Story Bibles, automated Continuity QA, and global multi-language publishing." />
+  <meta name="keywords" content="MiaoBi AI, AI novel writing, Story Bible, serialized fiction, long-context LLM, continuity QA, web novel studio, 妙笔生花" />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="canonical" href="https://miaobi.win/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="MiaoBi AI" />
+  <meta property="og:title" content="MiaoBi AI — AI Story Bible & Long-Form Fiction Studio" />
+  <meta property="og:description" content="Write 500k-word serialized novels without losing plot continuity. Built for solo fiction creators and indie web-novel studios." />
+  <meta property="og:url" content="https://miaobi.win/" />
+  <meta property="og:image" content="https://miaobi.win/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="MiaoBi AI — AI Story Bible & Long-Form Fiction Studio" />
+  <meta name="twitter:description" content="Write 500k-word serialized novels without losing plot continuity." />
+  <meta name="twitter:image" content="https://miaobi.win/og-image.jpg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "MiaoBi AI",
+    "alternateName": "妙笔生花",
+    "applicationCategory": "WritingApplication",
+    "operatingSystem": "Web",
+    "url": "https://miaobi.win/",
+    "description": "AI-native Story Bible and long-form serialized fiction studio with automated continuity QA and global multi-language publishing.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "creator": { "@type": "Organization", "name": "MiaoBi AI", "email": "founder@miaobi.win", "url": "https://miaobi.win/" }
+  }
+  </script>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="/">
+        <span class="logo-mark">✦</span>
+        <span>MiaoBi AI</span>
+        <span class="logo-cn">妙笔生花</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features" data-i18n="nav_features">Features</a>
+        <a href="#workflow" data-i18n="nav_workflow">Architecture</a>
+        <a href="#showcase" data-i18n="nav_showcase">Live Demos</a>
+        <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
+        <a href="#roadmap" data-i18n="nav_roadmap">Roadmap</a>
+      </nav>
+      <div class="nav-actions">
+        <a id="github-nav-link" class="btn-ghost" href="https://github.com/miaobi-ai/miaobi-ai" target="_blank" rel="noopener">GitHub</a>
+        <button id="lang-toggle" class="btn-ghost" type="button">中文</button>
+        <a class="btn-primary" href="https://miaobi-shenghua-epa.pages.dev/" target="_blank" rel="noopener" data-i18n="nav_launch">Launch Prototype →</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="pill" data-i18n="hero_pill">AI-Native Studio for Long-Form Serialized Fiction · Early Access</div>
+        <h1 class="hero-title" data-i18n="hero_title">
+          Write 500,000-Word Novels Without Ever Breaking Continuity.
+        </h1>
+        <p class="hero-sub" data-i18n="hero_sub">
+          MiaoBi AI combines a structured Story Bible, chapter beat engine, and automated continuity QA—helping indie authors write faster, protect complex lore, and publish globally in Chinese and English.
+        </p>
+        <div class="hero-cta">
+          <a class="btn-primary btn-lg" href="https://miaobi-shenghua-epa.pages.dev/" target="_blank" rel="noopener" data-i18n="cta_try">Try Web Prototype</a>
+          <a class="btn-outline btn-lg" href="https://shiguang-novels.pages.dev/" target="_blank" rel="noopener" data-i18n="cta_reader">View Live Reader Site</a>
+          <a id="github-hero-link" class="btn-outline btn-lg" href="https://github.com/miaobi-ai/miaobi-ai" target="_blank" rel="noopener">View on GitHub</a>
+        </div>
+
+        <div class="hero-preview">
+          <div class="preview-header">
+            <div class="window-dots">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="preview-title">MiaoBi Engine · Interactive Inspector</span>
+            </div>
+            <div class="preview-tabs" role="tablist">
+              <button class="tab-btn active" type="button" data-tab="bible">01 · Story Bible</button>
+              <button class="tab-btn" type="button" data-tab="qa">02 · Continuity QA</button>
+              <button class="tab-btn" type="button" data-tab="i18n">03 · SC → EN Gloss</button>
+            </div>
+          </div>
+
+          <div class="tab-panel active" id="tab-bible">
+            <div class="preview-grid">
+              <div class="preview-panel">
+                <div class="panel-label">Canonical Fact Layer (JSON Schema)</div>
+                <ul>
+                  <li><strong>Protagonist:</strong> Chen Yan — Paper-Effigy Craftsman (长生纸扎铺)</li>
+                  <li><strong>Hard World Rules:</strong> 3 Iron Taboos (子时不点睛 / 红纸不扎活人相 / 阴钱不收白日单)</li>
+                  <li><strong>Power Cooldown:</strong> Recorded taboos in <em>Book of a Hundred Taboos</em> limited to 1x/night</li>
+                  <li><strong>Active Foreshadowing:</strong> Black Copper Coin · Yin-Tide 3-Year Origin</li>
+                </ul>
+              </div>
+              <div class="preview-panel">
+                <div class="panel-label">Context Injection Summary</div>
+                <p class="draft-snippet">
+                  "Chapter 3: Breaking Rules with Rules — Red Sedan Retreats Three Steps. Retrieved 4 relevant character states, 2 iron taboos, and 1 unresolved arc hook. Token budget optimized at 4.2k context tokens."
+                </p>
+                <div class="metric-row">
+                  <span><strong>2,100</strong> chars/ch target</span>
+                  <span><strong>12</strong> Story Arcs</span>
+                  <span class="status-ok">✓ 0 Lore Conflicts</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-qa">
+            <div class="preview-grid">
+              <div class="preview-panel">
+                <div class="panel-label">Automated Continuity Agent Diff</div>
+                <div class="qa-alert">
+                  <div class="qa-badge warn">RULE CONFLICT DETECTED · CH. 14</div>
+                  <p>Draft triggers recorded taboo <strong>[Paper Substitute]</strong> twice during the same midnight sequence, violating <code>cooldown: 1/night</code> defined in <code>world_rules.md</code>.</p>
+                </div>
+                <div class="qa-alert ok">
+                  <div class="qa-badge pass">SUGGESTED FIX</div>
+                  <p>Consume 1x <em>Cinnabar Sealing Strip</em> as physical workaround, or defer second activation past 03:00 (Yin-hour end) to preserve tension.</p>
+                </div>
+              </div>
+              <div class="preview-panel">
+                <div class="panel-label">Continuity Audit Checklist</div>
+                <ul>
+                  <li><span class="status-ok">✓</span> Timeline progression (Night 3, 00:30 → 01:15)</li>
+                  <li><span class="status-ok">✓</span> Character inventory (Black Iron Shears, 300k IOU)</li>
+                  <li><span class="status-ok">✓</span> Arc 1 cliffhanger retention pacing verified</li>
+                  <li><span class="status-warn">!</span> 1 power-scaling cooldown constraint flagged</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-i18n">
+            <div class="preview-grid">
+              <div class="preview-panel">
+                <div class="panel-label">Source (Simplified Chinese)</div>
+                <p class="draft-snippet">
+                  「扎纸匠有三不接：子时不点睛，红纸不扎活人相，阴钱不收白日单。厉鬼讲规矩？不好意思，进了我的纸扎铺，谁是规矩我说了算！」
+                </p>
+                <div class="metric-row">
+                  <span>Glossary Locked: <strong>百忌录</strong> · <strong>长生纸扎铺</strong> · <strong>压轿钱</strong></span>
+                </div>
+              </div>
+              <div class="preview-panel">
+                <div class="panel-label">Localized (Global Web-Fiction English)</div>
+                <p class="draft-snippet">
+                  "A paper-effigy craftsman lives by three iron refusals: never dot the eyes at midnight, never fold red paper in a living likeness, never take ghost coin by daylight. Ghosts insist on rules? Step inside my shop—here, I decide what the rules are."
+                </p>
+                <div class="metric-row">
+                  <span class="status-ok">✓ 100% Glossary Match</span>
+                  <span>Tone: Folklore Suspense</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="feat_heading">Built for Real Long-Form Serialization</h2>
+          <p data-i18n="feat_sub">Generic chat windows forget character details after 3 chapters. MiaoBi AI structures fiction like software architecture.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-icon">📚</div>
+            <h3 data-i18n="f1_title">Structured Story Bible</h3>
+            <p data-i18n="f1_desc">Automatically tracks character states, world rules, timelines, and unresolved foreshadowing across hundreds of chapters.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">⚡</div>
+            <h3 data-i18n="f2_title">Beat-to-Chapter Co-Writing</h3>
+            <p data-i18n="f2_desc">Turn high-level arc outlines into detailed scene beats and paced prose while preserving the author's unique narrative voice.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🔍</div>
+            <h3 data-i18n="f3_title">Automated Continuity QA</h3>
+            <p data-i18n="f3_desc">AI continuity agents check every new draft against your canonical lore layer to catch timeline slips and power-scaling bugs before publishing.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🌏</div>
+            <h3 data-i18n="f4_title">Cross-Border Localization</h3>
+            <p data-i18n="f4_desc">Glossary-locked translation from Simplified/Traditional Chinese to natural English web-fiction prose for global readers.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">📱</div>
+            <h3 data-i18n="f5_title">Mobile-First Drafting & Local Backup</h3>
+            <p data-i18n="f5_desc">Write anywhere with local-first drafts, instant JSON snapshots, and distraction-free eye-care reading themes.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🚀</div>
+            <h3 data-i18n="f6_title">One-Click Reader Site Publishing</h3>
+            <p data-i18n="f6_desc">Export directly to SEO-optimized static reader portals with Sitemap, JSON-LD, RSS, and edge delivery on Cloudflare Pages.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="workflow" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="wf_heading">How the AI Architecture Works</h2>
+          <p data-i18n="wf_sub">A disciplined 4-layer pipeline designed for high-context LLM reasoning and automated QA agents.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3 data-i18n="s1_title">Market & Genre Calibration</h3>
+            <p data-i18n="s1_desc">Deconstruct pacing hooks, reader retention curves, and genre tropes before writing chapter one.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3 data-i18n="s2_title">Canonical Fact Layer</h3>
+            <p data-i18n="s2_desc">Lock character cards, hard magic/folklore rules, and foreshadowing ledgers as machine-readable context.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3 data-i18n="s3_title">Context-Aware Drafting</h3>
+            <p data-i18n="s3_desc">Inject only relevant lore, recent chapters, and active plot threads into each LLM generation call.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">04</span>
+            <h3 data-i18n="s4_title">Edge Publish & Distribution</h3>
+            <p data-i18n="s4_desc">Generate cover art, compile static SEO pages, and publish to independent international reader portals.</p>
+          </div>
+        </div>
+        <div class="stack-bar">
+          <span>Planned & Active Stack:</span>
+          <span class="stack-pill">Cloudflare Pages & Workers</span>
+          <span class="stack-pill">Cloudflare D1</span>
+          <span class="stack-pill">Long-Context LLM API</span>
+          <span class="stack-pill">Continuity QA Agents</span>
+          <span class="stack-pill">Open-Source Static Compiler</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="showcase" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="sc_heading">Live Prototypes & Production Proof</h2>
+          <p data-i18n="sc_sub">We are already dogfooding MiaoBi AI in production to write and publish original serialized fiction.</p>
+        </div>
+        <div class="showcase-grid">
+          <div class="showcase-card">
+            <div class="badge">Live Web Prototype</div>
+            <h3>MiaoBi Writing Studio</h3>
+            <p>Mobile-friendly drafting workspace with local draft persistence and JSON backup, deployed on Cloudflare Pages.</p>
+            <a class="link-arrow" href="https://miaobi-shenghua-epa.pages.dev/" target="_blank" rel="noopener">Open miaobi-shenghua-epa.pages.dev →</a>
+          </div>
+          <div class="showcase-card">
+            <div class="badge">Live Reader Portal</div>
+            <h3>ShiGuang Novels (拾光书屋)</h3>
+            <p>SEO-optimized static novel showcase featuring our flagship Chinese folklore suspense serial crafted with the MiaoBi workflow, complete with SC/TC toggle & custom AI cover art.</p>
+            <a class="link-arrow" href="https://shiguang-novels.pages.dev/" target="_blank" rel="noopener">Open shiguang-novels.pages.dev →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="pr_heading">Planned Creator Pricing</h2>
+          <p data-i18n="pr_sub">Currently free during Early Access. Transparent tiers planned for our 2027 public beta launch.</p>
+        </div>
+        <div class="pricing-grid">
+          <div class="price-card">
+            <div class="price-tier">Indie Free</div>
+            <div class="price-val">$0 <span>/ month</span></div>
+            <p class="price-desc">For solo writers getting started with structured serialization.</p>
+            <ul>
+              <li>Local-first web & mobile studio</li>
+              <li>Story Bible Markdown templates</li>
+              <li>JSON snapshot backup & export</li>
+              <li>Static reader site generator</li>
+            </ul>
+            <a class="btn-outline" href="https://miaobi-shenghua-epa.pages.dev/" target="_blank" rel="noopener">Use Prototype Free</a>
+          </div>
+          <div class="price-card featured">
+            <div class="badge">Planned · Q1 2027</div>
+            <div class="price-tier">Pro Author</div>
+            <div class="price-val">$19 <span>/ month</span></div>
+            <p class="price-desc">Full cloud LLM co-writing & automated continuity protection.</p>
+            <ul>
+              <li>Long-context AI chapter drafting</li>
+              <li>Automated Continuity QA agent</li>
+              <li>Cloud sync across desktop & mobile</li>
+              <li>Glossary-locked SC / TC / EN localization</li>
+            </ul>
+            <a class="btn-primary" href="mailto:founder@miaobi.win?subject=MiaoBi%20AI%20Pro%20Early%20Access">Join Early Access</a>
+          </div>
+          <div class="price-card">
+            <div class="price-tier">Studio & IP</div>
+            <div class="price-val">$79 <span>/ month</span></div>
+            <p class="price-desc">For multi-book indie studios and comic/audio adaptation teams.</p>
+            <ul>
+              <li>Unlimited Story Bibles & shared glossaries</li>
+              <li>Cover art & arc storyboard generation</li>
+              <li>Custom domain reader portals & RSS</li>
+              <li>Priority API throughput & webhooks</li>
+            </ul>
+            <a class="btn-outline" href="mailto:founder@miaobi.win?subject=MiaoBi%20AI%20Studio%20Inquiry">Contact Founder</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmap" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="rm_heading">2027 Product Roadmap</h2>
+          <p data-i18n="rm_sub">Scaling from an indie creator workflow into a cloud-native AI fiction platform.</p>
+        </div>
+        <div class="roadmap-list">
+          <div class="roadmap-item">
+            <span class="rm-tag done">Q4 2026 · Shipped</span>
+            <div>
+              <strong>Core Workflow, Local-First Studio & Static Reader Engine</strong>
+              <p>Structured Story Bible format, mobile writing prototype, JSON backup, SC/TC switching, and SEO-ready Cloudflare Pages publishing.</p>
+            </div>
+          </div>
+          <div class="roadmap-item">
+            <span class="rm-tag next">Q1 2027 · Next</span>
+            <div>
+              <strong>Cloud LLM API Integration & Automated Continuity Agent</strong>
+              <p>Connect long-context LLM APIs for real-time chapter drafting, automated lore/timeline conflict detection, and character voice consistency checks.</p>
+            </div>
+          </div>
+          <div class="roadmap-item">
+            <span class="rm-tag planned">Q2 2027 · Planned</span>
+            <div>
+              <strong>Visual Cover/Storyboard Generation & Global EN Localization</strong>
+              <p>Integrated book cover & comic-storyboard generation for serialized arcs, plus glossary-aware Chinese-to-English publishing pipelines.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container contact-box">
+        <h2 data-i18n="ct_heading">Built by an Indie Founder. Open for Early Collaborators.</h2>
+        <p data-i18n="ct_sub">Interested in early access, API partnerships, or testing MiaoBi AI for your serialized novel? Reach out directly.</p>
+        <div class="contact-actions">
+          <a id="contact-email-link" class="btn-primary btn-lg" href="mailto:founder@miaobi.win">Contact: founder@miaobi.win</a>
+          <a id="github-footer-cta" class="btn-outline btn-lg" href="https://github.com/miaobi-ai/miaobi-ai" target="_blank" rel="noopener">Explore GitHub Repo</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 MiaoBi AI (妙笔生花). All rights reserved.</div>
+      <div class="footer-links">
+        <a id="github-footer-link" href="https://github.com/miaobi-ai/miaobi-ai" target="_blank" rel="noopener">GitHub</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms of Service</a>
+        <a href="https://shiguang-novels.pages.dev/" target="_blank" rel="noopener">Reader Showcase</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
